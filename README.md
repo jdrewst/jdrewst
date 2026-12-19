@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Andrew!
-👩🏻‍💻 A data enthusiast and aspiring Data Scientist.<br/>
+👩🏻‍💻 A data enthusiast and aspiring AI/ML Engineer.<br/>
 👩🏻‍🎓 Studying at the Polytechnic University of the Philippines - Manila<br/>
 💭 Currently learning about Artificial Intelligence and Data Science!<br/>
 
